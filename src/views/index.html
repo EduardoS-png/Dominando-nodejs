@@ -4,13 +4,31 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home</title>
+    <link rel="stylesheet" href="/css/home.css" />
   </head>
   <body>
-    <div class="box">
-      <h1>🏠 Página Inicial</h1>
-      <p id="mensagem"></p>
+    <header class="topo">
+      <h1>Meu Sistema</h1>
+      <a href="/login" class="btn-login">Login</a>
+    </header>
 
-      <a href="/login">Ir para Login</a>
-    </div>
+    <main class="container">
+      <section class="card">
+        <h2>🚀 Projeto Node + Express</h2>
+        <p>
+          Esta é a página inicial do sistema.<br />
+          Se você está vendo isso, o <b>MVC</b> está funcionando corretamente.
+        </p>
+
+        <button id="btnTeste">Testar JavaScript</button>
+        <span id="mensagem"></span>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>© 2025 — Projeto de Estudos</p>
+    </footer>
+
+    <script src="/js/home.js"></script>
   </body>
 </html>
