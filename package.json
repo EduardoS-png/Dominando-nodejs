@@ -1,0 +1,17 @@
+{
+  "name": "dominando-nodejs",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Eduardo de Sousa",
+  "license": "ISC",
+  "description": "Aprendendo Node.js do básico ao avançado",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
